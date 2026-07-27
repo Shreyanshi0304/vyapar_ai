@@ -1,0 +1,6 @@
+{
+  "name": "Vyapar AI",
+  "description": "AI-powered Instagram comment buying intent analyzer & sales conversion tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
